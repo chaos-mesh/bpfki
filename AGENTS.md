@@ -88,3 +88,9 @@ Create commits, push branches, and open PRs only with the user's explicit
 authorization. Use `git commit --signoff` for DCO. Review the final diff before
 committing, state the checks actually run, and leave merging or publishing to
 the user's authorization.
+
+## Commits, pull requests, and changelog
+
+- Summarize the main change in a short commit subject. Omit the body unless the reason needs explanation.
+- In PR descriptions, briefly explain the problem and what changed. Include only essential technical details and any required validation summary. Leave debugging history, local test details, commands, and logs out of the PR.
+- Keep changelog entries short. Focus on user-visible changes and essential compatibility or upgrade notes. For changes merged via PRs, end each entry with Markdown links to all relevant PRs.
